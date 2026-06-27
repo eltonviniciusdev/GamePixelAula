@@ -106,7 +106,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_1n8aq")
 }],
 "loop": 1,
-"name": &"ataque",
+"name": &"attack",
 "speed": 5.0
 }, {
 "frames": [{
@@ -166,15 +166,13 @@ shape = SubResource("CapsuleShape2D_hmd6n")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2077809568]
 z_index = 1
-position = Vector2(1.0000001, -1.0000004)
+position = Vector2(3.5527137e-15, -2.0000002)
 scale = Vector2(0.51354164, 0.5598958)
 sprite_frames = SubResource("SpriteFrames_hmd6n")
 animation = &"idie"
 autoplay = "idie"
-frame_progress = 0.8132857
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1259377874]
-limit_left = 0
-limit_top = -9999999
-limit_bottom = 138
+limit_left = -1
+limit_bottom = 210
 position_smoothing_enabled = true

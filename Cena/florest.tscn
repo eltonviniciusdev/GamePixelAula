@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bg0hkupw2twwp"]
+
+[ext_resource type="Texture2D" uid="uid://bstqgd20gmagc" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/6 - Distant_trees.png" id="3_ltlo8"]
+[ext_resource type="Texture2D" uid="uid://dxsboitbogy5g" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/5 - Tree_row_BG_2.png" id="4_xp3lg"]
+[ext_resource type="Texture2D" uid="uid://dhbef8lf413s6" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/4 - Tree_row_BG_1.png" id="5_y5nnt"]
+[ext_resource type="Texture2D" uid="uid://d4jtsrtgw8x7n" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/3 - Bottom_leaf_piles.png" id="6_d82gh"]
+[ext_resource type="Texture2D" uid="uid://kqitdgxwjs4f" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/2 - Trees.png" id="7_h2qi1"]
+[ext_resource type="Texture2D" uid="uid://dioe7cdvnh5gl" path="res://Sprites/Seasonal Tilesets/Seasonal Tilesets/2 - Autumn Forest/Background parts/1 - Leaf_top.png" id="8_coksb"]
+
+[node name="Florest" type="Node2D" unique_id=69747200]
+position = Vector2(-1, 58)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1855688730]
+
+[node name="6" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1297206770]
+motion_scale = Vector2(0.1, 0.1)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/6" unique_id=150464105]
+texture_repeat = 2
+texture = ExtResource("3_ltlo8")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="5" type="ParallaxLayer" parent="ParallaxBackground" unique_id=389364655]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/5" unique_id=1684773888]
+texture_repeat = 2
+texture = ExtResource("4_xp3lg")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="4" type="ParallaxLayer" parent="ParallaxBackground" unique_id=288904615]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/4" unique_id=1283600704]
+texture_repeat = 2
+texture = ExtResource("5_y5nnt")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="3" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1874902177]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/3" unique_id=472762644]
+texture_repeat = 2
+texture = ExtResource("6_d82gh")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="2" type="ParallaxLayer" parent="ParallaxBackground" unique_id=215485561]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/2" unique_id=2117900758]
+texture_repeat = 2
+texture = ExtResource("7_h2qi1")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
+
+[node name="1" type="ParallaxLayer" parent="ParallaxBackground" unique_id=841636723]
+motion_scale = Vector2(0.2, 0.2)
+motion_mirroring = Vector2(288, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/1" unique_id=2125148232]
+texture_repeat = 2
+texture = ExtResource("8_coksb")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 576, 208)
